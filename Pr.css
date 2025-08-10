@@ -1,0 +1,18 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#myText{
+    padding: 5px;
+}
+#mySubmit{
+    padding: 6.2px;
+    background-color: rgb(0, 181, 0);
+    transition: background-color 0.4s ease-out;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 2px;
+}
+#mySubmit:hover{
+    background-color: rgb(0, 139, 0);
+}
